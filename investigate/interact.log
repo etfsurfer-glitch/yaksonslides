@@ -1,0 +1,6 @@
+[error] Failed to fetch user data: SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input
+    at ut (https://jpjyvbnx.gensparkspace.com/:1162:37177)
+[log] onResize 1280
+[log] transformScale 1
+[log] onResize 1280
+[log] transformScale 1

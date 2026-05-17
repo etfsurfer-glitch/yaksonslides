@@ -1,0 +1,107 @@
+[
+  {
+    "url": "https://jpjyvbnx.gensparkspace.com/",
+    "status": 200,
+    "ct": "text/html; charset=utf-8",
+    "xfo": "",
+    "csp": ""
+  },
+  {
+    "url": "https://jpjyvbnx.gensparkspace.com/api/user",
+    "status": 204,
+    "ct": "",
+    "xfo": "",
+    "csp": ""
+  },
+  {
+    "url": "https://jpjyvbnx.gensparkspace.com/api/project/slide_data?project_id=adbc531f-3a5e-4699-81c5-4a22adce2361",
+    "status": 200,
+    "ct": "application/json",
+    "xfo": "",
+    "csp": ""
+  },
+  {
+    "url": "https://www.genspark.ai/api/files/s/sKKvHrqQ",
+    "status": 302,
+    "ct": "",
+    "xfo": "SAMEORIGIN",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  },
+  {
+    "url": "https://public.gensparkspace.com/api/files/s/sKKvHrqQ",
+    "status": 200,
+    "ct": "text/html",
+    "xfo": "ALLOWALL",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  },
+  {
+    "url": "https://www.genspark.ai/slide-inner.js?_v=1",
+    "status": 200,
+    "ct": "text/javascript; charset=utf-8",
+    "xfo": "SAMEORIGIN",
+    "csp": "frame-ancestors 'self' chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak ms-appx-web: https://*.officeapps.live.com https://*.sharepoint.com https"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap",
+    "status": 200,
+    "ct": "text/css; charset=utf-8",
+    "xfo": "SAMEORIGIN",
+    "csp": ""
+  },
+  {
+    "url": "https://www.genspark.ai/api/files/s/4Su3dimQ",
+    "status": 302,
+    "ct": "",
+    "xfo": "SAMEORIGIN",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  },
+  {
+    "url": "https://public.gensparkspace.com/api/files/s/4Su3dimQ",
+    "status": 200,
+    "ct": "image/jpeg",
+    "xfo": "ALLOWALL",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  },
+  {
+    "url": "https://www.genspark.ai/api/files/s/sKKvHrqQ",
+    "status": 302,
+    "ct": "",
+    "xfo": "SAMEORIGIN",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  },
+  {
+    "url": "https://public.gensparkspace.com/api/files/s/sKKvHrqQ",
+    "status": 200,
+    "ct": "text/html",
+    "xfo": "ALLOWALL",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap",
+    "status": 200,
+    "ct": "text/css; charset=utf-8",
+    "xfo": "SAMEORIGIN",
+    "csp": ""
+  },
+  {
+    "url": "https://www.genspark.ai/slide-inner.js?_v=1",
+    "status": 200,
+    "ct": "text/javascript; charset=utf-8",
+    "xfo": "SAMEORIGIN",
+    "csp": "frame-ancestors 'self' chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak ms-appx-web: https://*.officeapps.live.com https://*.sharepoint.com https"
+  },
+  {
+    "url": "https://www.genspark.ai/api/files/s/4Su3dimQ",
+    "status": 302,
+    "ct": "",
+    "xfo": "SAMEORIGIN",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  },
+  {
+    "url": "https://public.gensparkspace.com/api/files/s/4Su3dimQ",
+    "status": 200,
+    "ct": "image/jpeg",
+    "xfo": "ALLOWALL",
+    "csp": "frame-ancestors * chrome-extension://leiiflpjdkfadkiicfabhggpfdfebdmh chrome-extension://hmdkfngkncmbgiehonfebecighedjiak"
+  }
+]

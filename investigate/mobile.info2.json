@@ -1,0 +1,101 @@
+{
+  "url": "https://jpjyvbnx.gensparkspace.com/",
+  "viewport": {
+    "w": 390,
+    "h": 844
+  },
+  "slideContent": {
+    "rect": {
+      "x": 20,
+      "y": 243.890625,
+      "width": 350,
+      "height": 199,
+      "top": 243.890625,
+      "right": 370,
+      "bottom": 442.890625,
+      "left": 20
+    },
+    "width": "350px",
+    "height": "199px",
+    "transform": "none",
+    "overflow": "visible",
+    "innerHTML_preview": "<div data-v-de62f1b4=\"\" class=\"iframe-container\" style=\"height: 197px;\"><div data-v-acf7cf76=\"\" data-v-de62f1b4=\"\" class=\"html-content-viewer\" style=\"height: auto; transform: scale(0.273438); transform-origin: left top; width: 1280px;\"><iframe data-v-acf7cf76=\"\" src=\"https://www.genspark.ai/api/files/s/sKKvHrqQ\" frameborder=\"0\" scrolling=\"yes\" referrerpolicy=\"origin\" style=\"width: 1280px; transform: scale(1); transform-origin: left top; height: 720px; overflow: auto; display: block; border-width",
+    "children": [
+      {
+        "tag": "DIV",
+        "cls": "iframe-container",
+        "id": "",
+        "rect": {
+          "x": 20,
+          "y": 243.890625,
+          "width": 352,
+          "height": 199,
+          "top": 243.890625,
+          "right": 372,
+          "bottom": 442.890625,
+          "left": 20
+        },
+        "transform": "none",
+        "width": "350px",
+        "height": "197px"
+      },
+      {
+        "tag": "DIV",
+        "cls": "slide-navigation-container",
+        "id": "",
+        "rect": {
+          "x": 87,
+          "y": 707.609375,
+          "width": 216,
+          "height": 46.390625,
+          "top": 707.609375,
+          "right": 303,
+          "bottom": 754,
+          "left": 87
+        },
+        "transform": "matrix(1, 0, 0, 1, -108, 0)",
+        "width": "168px",
+        "height": "22.3906px"
+      }
+    ]
+  },
+  "slidesMobileContainer": {
+    "rect": {
+      "x": 20,
+      "y": 81.796875,
+      "width": 350,
+      "height": 559.1875,
+      "top": 81.796875,
+      "right": 370,
+      "bottom": 640.984375,
+      "left": 20
+    },
+    "overflow": "visible",
+    "height": "475.188px",
+    "children": [
+      {
+        "tag": "DIV",
+        "cls": "slide-content",
+        "rect": {
+          "x": 20,
+          "y": 243.890625,
+          "width": 350,
+          "height": 199,
+          "top": 243.890625,
+          "right": 370,
+          "bottom": 442.890625,
+          "left": 20
+        },
+        "width": "350px",
+        "height": "199px",
+        "transform": "none"
+      }
+    ]
+  },
+  "bodyScroll": {
+    "scrollWidth": 390,
+    "scrollHeight": 844,
+    "clientWidth": 390,
+    "clientHeight": 844
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "url": "https://jpjyvbnx.gensparkspace.com/",
+  "viewport": {
+    "w": 1280,
+    "h": 800
+  },
+  "slideContent": {
+    "rect": {
+      "x": 20,
+      "y": 93,
+      "width": 1240,
+      "height": 730.390625,
+      "top": 93,
+      "right": 1260,
+      "bottom": 823.390625,
+      "left": 20
+    },
+    "width": "1240px",
+    "height": "730.391px",
+    "transform": "none",
+    "overflow": "visible",
+    "innerHTML_preview": "<div data-v-de62f1b4=\"\" class=\"slide-header\">1 / 53</div><div data-v-de62f1b4=\"\" class=\"iframe-container relative\" style=\"height: 698px;\"><div data-v-acf7cf76=\"\" data-v-de62f1b4=\"\" class=\"html-content-viewer\" style=\"height: auto; transform: scale(0.96875); transform-origin: left top; width: 1280px;\"><iframe data-v-acf7cf76=\"\" src=\"https://www.genspark.ai/api/files/s/sKKvHrqQ\" frameborder=\"0\" scrolling=\"yes\" referrerpolicy=\"origin\" style=\"width: 1280px; transform: scale(1); transform-origin: left",
+    "children": [
+      {
+        "tag": "DIV",
+        "cls": "slide-header",
+        "id": "",
+        "rect": {
+          "x": 20,
+          "y": 93,
+          "width": 1264,
+          "height": 22.390625,
+          "top": 93,
+          "right": 1284,
+          "bottom": 115.390625,
+          "left": 20
+        },
+        "transform": "none",
+        "width": "1240px",
+        "height": "22.3906px"
+      },
+      {
+        "tag": "DIV",
+        "cls": "iframe-container relative",
+        "id": "",
+        "rect": {
+          "x": 20,
+          "y": 123.390625,
+          "width": 1242,
+          "height": 700,
+          "top": 123.390625,
+          "right": 1262,
+          "bottom": 823.390625,
+          "left": 20
+        },
+        "transform": "none",
+        "width": "1240px",
+        "height": "698px"
+      }
+    ]
+  },
+  "bodyScroll": {
+    "scrollWidth": 1280,
+    "scrollHeight": 800,
+    "clientWidth": 1280,
+    "clientHeight": 800
+  }
+}

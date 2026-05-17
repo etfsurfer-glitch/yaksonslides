@@ -1,0 +1,97 @@
+{
+  "title": "Genspark",
+  "bodyClasses": "",
+  "slideElements": [
+    {
+      "tag": "svg",
+      "cls": {},
+      "id": "",
+      "visible": false,
+      "rect": {
+        "x": 24,
+        "y": 18.390625,
+        "width": 24,
+        "height": 24,
+        "top": 18.390625,
+        "right": 48,
+        "bottom": 42.390625,
+        "left": 24
+      },
+      "display": "block",
+      "transform": "none",
+      "overflow": "hidden"
+    },
+    {
+      "tag": "DIV",
+      "cls": "slides-container slides-mobile-container",
+      "id": "",
+      "visible": true,
+      "rect": {
+        "x": 20,
+        "y": 81.796875,
+        "width": 350,
+        "height": 559.1875,
+        "top": 81.796875,
+        "right": 370,
+        "bottom": 640.984375,
+        "left": 20
+      },
+      "display": "flex",
+      "transform": "none",
+      "overflow": "visible"
+    },
+    {
+      "tag": "DIV",
+      "cls": "slide-content",
+      "id": "",
+      "visible": true,
+      "rect": {
+        "x": 20,
+        "y": 243.890625,
+        "width": 350,
+        "height": 199,
+        "top": 243.890625,
+        "right": 370,
+        "bottom": 442.890625,
+        "left": 20
+      },
+      "display": "block",
+      "transform": "none",
+      "overflow": "visible"
+    },
+    {
+      "tag": "DIV",
+      "cls": "slide-navigation-container",
+      "id": "",
+      "visible": true,
+      "rect": {
+        "x": 87,
+        "y": 707.609375,
+        "width": 216,
+        "height": 46.390625,
+        "top": 707.609375,
+        "right": 303,
+        "bottom": 754,
+        "left": 87
+      },
+      "display": "flex",
+      "transform": "matrix(1, 0, 0, 1, -108, 0)",
+      "overflow": "visible"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "svg",
+      "cls": {},
+      "id": "",
+      "text": "",
+      "visible": false,
+      "display": "block"
+    }
+  ],
+  "viewport": {
+    "w": 390,
+    "h": 844
+  },
+  "metaViewport": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+}

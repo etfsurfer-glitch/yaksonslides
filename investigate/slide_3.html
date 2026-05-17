@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=1280, height=720, initial-scale=1.0" name="viewport"/>
+<title>Global Expansion Map - Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+    body { margin:0; padding:0; width:1280px; height:720px; overflow:hidden; }
+    .slide-container { position:relative; width:1280px; height:720px; overflow:hidden; background: #F5F0E8; }
+    
+    @keyframes pulse-hq {
+      0%, 100% { box-shadow: 0 0 8px 4px rgba(203,170,105,0.5); transform: scale(1); }
+      50% { box-shadow: 0 0 18px 8px rgba(203,170,105,0.7); transform: scale(1.08); }
+    }
+    @keyframes pulse-branch {
+      0%, 100% { box-shadow: 0 0 4px 2px rgba(203,170,105,0.35); }
+      50% { box-shadow: 0 0 10px 4px rgba(203,170,105,0.6); }
+    }
+    @keyframes lineReveal {
+      from { stroke-dashoffset: 400; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes popGlow {
+      0% { transform: scale(1); text-shadow: none; }
+      50% { transform: scale(1.05); text-shadow: 0 0 15px rgba(203,170,105,0.5); }
+      100% { transform: scale(1); text-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+<div class="slide-container">
+<div data-object="true" data-object-type="image" style="position:absolute; left:420px; top:0; width:860px; height:720px; z-index:1; overflow:hidden;">
+<img src="https://www.genspark.ai/api/files/s/gr6Re6Jb" style="position:absolute; left:-731px; top:-354px; width:1720px; height:1440px; opacity:0.85;"/>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:0; top:0; width:640px; height:720px; z-index:2; background:#F5F0E8; box-shadow: 40px 0 60px 40px #F5F0E8;"></div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:60px; top:65px; width:300px; height:20px; z-index:10;">
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.4em; color:#CBAA69; font-weight:600;">FROM KOREA TO ASIA</p>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:60px; top:95px; width:35px; height:1px; background:#CBAA69; z-index:10;"></div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:60px; top:110px; width:450px; height:180px; z-index:10;">
+<h1 style="margin:0; font-family:'Playfair Display',serif; font-size:60px; font-weight:700; color:#1C1A14; line-height:1.3;">Global</h1>
+<h1 style="margin:0; font-family:'Playfair Display',serif; font-size:60px; font-weight:400; font-style:italic; color:#8B6914; line-height:1.3;">Expansion</h1>
+</div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:60px; top:280px; width:340px; height:50px; z-index:10;">
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:13px; color:#4A3F30; line-height:1.75; font-weight:400;">Rooted in Korea, Yakson continues<br/>to grow its presence across Asia.</p>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:60px; top:340px; width:340px; height:1px; background:rgba(203,170,105,0.3); z-index:10;"></div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:60px; top:360px; width:480px; height:180px; z-index:10;">
+<div style="display:flex; gap:16px; align-items:stretch; margin-top:20px;">
+<div style="flex:1; background:#FFFFFF; box-shadow:0 4px 24px rgba(0,0,0,0.06), 0 1px 4px rgba(203,170,105,0.12); border-top:2px solid #CBAA69; padding:20px 14px 18px; border-radius:3px; animation: fadeInUp 0.7s ease-out 0.3s both; box-sizing: border-box;">
+<p style="margin:0; font-family:'Playfair Display',serif; font-size:46px; font-weight:700; color:#1C1A14; line-height:1; letter-spacing:-0.02em; display:inline-block;"><span id="stat-loc">0</span><span style="color:#CBAA69;">+</span></p>
+<div style="width:24px; height:2px; background:#CBAA69; margin:12px 0 10px;"></div>
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:9px; letter-spacing:0.12em; color:#CBAA69; font-weight:600; line-height:1.5;">LOCATIONS<br/>IN KOREA</p>
+</div>
+<div style="flex:1; background:#FFFFFF; box-shadow:0 4px 24px rgba(0,0,0,0.06), 0 1px 4px rgba(203,170,105,0.12); border-top:2px solid #CBAA69; padding:20px 14px 18px; border-radius:3px; animation: fadeInUp 0.7s ease-out 0.5s both; box-sizing: border-box;">
+<p style="margin:0; font-family:'Playfair Display',serif; font-size:46px; font-weight:700; color:#1C1A14; line-height:1; letter-spacing:-0.02em; display:inline-block;"><span id="stat-yr">0</span><span style="color:#CBAA69;">+</span></p>
+<div style="width:24px; height:2px; background:#CBAA69; margin:12px 0 10px;"></div>
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:9px; letter-spacing:0.12em; color:#CBAA69; font-weight:600; line-height:1.5;">YEARS OF<br/>HERITAGE</p>
+</div>
+<div style="flex:1; background:#FFFFFF; box-shadow:0 4px 24px rgba(0,0,0,0.06), 0 1px 4px rgba(203,170,105,0.12); border-top:2px solid #CBAA69; padding:20px 14px 18px; border-radius:3px; animation: fadeInUp 0.7s ease-out 0.7s both; box-sizing: border-box;">
+<p style="margin:0; font-family:'Playfair Display',serif; font-size:46px; font-weight:700; color:#1C1A14; line-height:1; letter-spacing:-0.02em; display:inline-block;"><span id="stat-cnt">0</span></p>
+<div style="width:24px; height:2px; background:#CBAA69; margin:12px 0 10px;"></div>
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:9px; letter-spacing:0.12em; color:#CBAA69; font-weight:600; line-height:1.5;">COUNTRIES<br/>IN ASIA</p>
+</div>
+</div>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:0; top:0; width:1280px; height:720px; z-index:15; pointer-events:none;">
+<svg style="width:100%; height:100%;" viewbox="0 0 1280 720">
+<defs>
+<marker id="arrow1" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3">
+<path d="M0,0 L0,6 L6,3 z" fill="rgba(203,170,105,0.9)"></path>
+</marker>
+<marker id="arrow2" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3">
+<path d="M0,0 L0,6 L6,3 z" fill="rgba(203,170,105,0.9)"></path>
+</marker>
+<marker id="arrow3" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3">
+<path d="M0,0 L0,6 L6,3 z" fill="rgba(203,170,105,0.9)"></path>
+</marker>
+<marker id="arrow4" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3">
+<path d="M0,0 L0,6 L6,3 z" fill="rgba(203,170,105,0.9)"></path>
+</marker>
+<marker id="arrow5" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3">
+<path d="M0,0 L0,6 L6,3 z" fill="rgba(203,170,105,0.9)"></path>
+</marker>
+<marker id="arrow6" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3">
+<path d="M0,0 L0,6 L6,3 z" fill="rgba(203,170,105,0.9)"></path>
+</marker>
+</defs>
+<path d="M 893 151 Q 873 452 647 626" fill="none" marker-end="url(#arrow1)" stroke="rgba(203,170,105,0.75)" stroke-dasharray="8 4" stroke-width="1.5" style="animation: lineReveal 1.5s ease-out 0.5s both;"></path>
+<path d="M 893 151 Q 876 456 654 635" fill="none" marker-end="url(#arrow2)" stroke="rgba(203,170,105,0.6)" stroke-dasharray="7 5" stroke-width="1.3" style="animation: lineReveal 1.5s ease-out 0.65s both;"></path>
+<path d="M 893 151 Q 968 75 997 131" fill="none" marker-end="url(#arrow3)" stroke="rgba(203,170,105,0.75)" stroke-dasharray="8 4" stroke-width="1.5" style="animation: lineReveal 1.2s ease-out 0.3s both;"></path>
+<path d="M 893 151 Q 935 92 948 144" fill="none" marker-end="url(#arrow4)" stroke="rgba(203,170,105,0.6)" stroke-dasharray="7 5" stroke-width="1.3" style="animation: lineReveal 1.2s ease-out 0.45s both;"></path>
+<path d="M 893 151 Q 845 65 771 121" fill="none" marker-end="url(#arrow5)" stroke="rgba(203,170,105,0.75)" stroke-dasharray="8 4" stroke-width="1.5" style="animation: lineReveal 1.2s ease-out 0.4s both;"></path>
+<path d="M 893 151 Q 855 110 830 253" fill="none" marker-end="url(#arrow6)" stroke="rgba(203,170,105,0.6)" stroke-dasharray="7 5" stroke-width="1.3" style="animation: lineReveal 1.3s ease-out 0.55s both;"></path>
+</svg>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:884px; top:142px; width:18px; height:18px; z-index:20; border-radius:50%; background:#CBAA69; border:2px solid #FFE48A; animation: pulse-hq 2s infinite;"></div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:910px; top:22px; width:260px; height:80px; z-index:21;">
+<div style="background:#FFFFFF; box-shadow:0 4px 10px rgba(0,0,0,0.08); border:1px solid rgba(203,170,105,0.6); padding:7px 9px; border-radius:3px; box-sizing:border-box; text-align:left;">
+<p style="margin:0 0 3px 0; font-family:'Montserrat',sans-serif; font-size:14px; letter-spacing:0.12em; color:#CBAA69; font-weight:700;"><span style="font-size:26px; margin-right:4px; letter-spacing:0; vertical-align:middle;">🇰🇷</span>KOREA</p>
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.1em; color:#4A3F30;">Origin · Headquarters</p>
+</div>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:642px; top:621px; width:10px; height:10px; z-index:20; border-radius:50%; background:#CBAA69; border:1.5px solid #E8D5A0; animation: pulse-branch 2.5s infinite 0.5s;"></div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:649px; top:630px; width:10px; height:10px; z-index:20; border-radius:50%; background:#C4A55F; border:1.5px solid #E8D5A0; animation: pulse-branch 2.5s infinite 0.8s;"></div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:720px; top:580px; width:215px; height:95px; z-index:21;">
+<div style="background:#FFFFFF; box-shadow:0 4px 10px rgba(0,0,0,0.08); border:1px solid rgba(203,170,105,0.6); padding:7px 9px; border-radius:3px; box-sizing:border-box; text-align:left;">
+<p style="margin:0 0 3px 0; font-family:'Montserrat',sans-serif; font-size:14px; letter-spacing:0.12em; color:#CBAA69; font-weight:700;"><span style="font-size:26px; margin-right:4px; letter-spacing:0; vertical-align:middle;">🇸🇬</span>SINGAPORE</p>
+<p style="margin:0 0 2px 0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.06em; color:#4A3F30;">● Wheelock Place</p>
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.06em; color:#4A3F30;">● Star Vista</p>
+</div>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:992px; top:126px; width:10px; height:10px; z-index:20; border-radius:50%; background:#CBAA69; border:1.5px solid #E8D5A0; animation: pulse-branch 2.5s infinite 1.0s;"></div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:943px; top:139px; width:10px; height:10px; z-index:20; border-radius:50%; background:#C4A55F; border:1.5px solid #E8D5A0; animation: pulse-branch 2.5s infinite 1.2s;"></div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:1005px; top:210px; width:195px; height:95px; z-index:21;">
+<div style="background:#FFFFFF; box-shadow:0 4px 10px rgba(0,0,0,0.08); border:1px solid rgba(203,170,105,0.6); padding:7px 9px; border-radius:3px; box-sizing:border-box; text-align:left;">
+<p style="margin:0 0 3px 0; font-family:'Montserrat',sans-serif; font-size:14px; letter-spacing:0.12em; color:#CBAA69; font-weight:700;"><span style="font-size:26px; margin-right:4px; letter-spacing:0; vertical-align:middle;">🇯🇵</span>JAPAN</p>
+<p style="margin:0 0 2px 0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.06em; color:#4A3F30;">● Tokyo</p>
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.06em; color:#4A3F30;">● Osaka</p>
+</div>
+</div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:766px; top:116px; width:10px; height:10px; z-index:20; border-radius:50%; background:#CBAA69; border:1.5px solid #E8D5A0; animation: pulse-branch 2.5s infinite 0.7s;"></div>
+<div data-object="true" data-object-type="shape" style="position:absolute; left:825px; top:248px; width:10px; height:10px; z-index:20; border-radius:50%; background:#C4A55F; border:1.5px solid #E8D5A0; animation: pulse-branch 2.5s infinite 0.9s;"></div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:480px; top:108px; width:195px; height:95px; z-index:21;">
+<div style="background:#FFFFFF; box-shadow:0 4px 10px rgba(0,0,0,0.08); border:1px solid rgba(203,170,105,0.6); padding:7px 9px; border-radius:3px; text-align:left; box-sizing:border-box;">
+<p style="margin:0 0 3px 0; font-family:'Montserrat',sans-serif; font-size:14px; letter-spacing:0.12em; color:#CBAA69; font-weight:700;"><span style="font-size:26px; margin-right:4px; letter-spacing:0; vertical-align:middle;">🇨🇳</span>CHINA</p>
+<p style="margin:0 0 2px 0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.06em; color:#4A3F30;">● Beijing</p>
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.06em; color:#4A3F30;">● Shanghai</p>
+</div>
+</div>
+<div data-object="true" data-object-type="textbox" style="position:absolute; left:1040px; top:680px; width:220px; height:30px; z-index:10; text-align:right;">
+<p style="margin:0; font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:0.3em; color:rgba(28,26,20,0.4); font-weight:600;">YAKSON AESTHETICS</p>
+</div>
+</div>
+<script>
+(function() {
+  function countUp(el, target, duration) {
+    var startTime = null;
+    function step(ts) {
+      if (!startTime) startTime = ts;
+      var progress = Math.min((ts - startTime) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(eased * target);
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = target;
+        el.parentNode.style.animation = 'popGlow 0.4s ease-out forwards';
+      }
+    }
+    requestAnimationFrame(step);
+  }
+  
+  var hasRun = false;
+  function runCounters() {
+    if (hasRun) return;
+    hasRun = true;
+    var loc = document.getElementById('stat-loc');
+    var yr = document.getElementById('stat-yr');
+    var cnt = document.getElementById('stat-cnt');
+    if (loc) countUp(loc, 138, 2000);
+    if (yr) countUp(yr, 47, 1800);
+    if (cnt) countUp(cnt, 4, 1200);
+  }
+
+  if (document.readyState === 'complete' || document.readyState === 'interactive') {
+    setTimeout(runCounters, 50);
+  } else {
+    document.addEventListener('DOMContentLoaded', runCounters);
+    window.addEventListener('load', runCounters);
+  }
+  setTimeout(runCounters, 300);
+})();
+</script>
+</body>
+</html>
